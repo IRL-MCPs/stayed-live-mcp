@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/stayed-live-mcp",
+  "description": "24/7 website, competitor change, restock, and backlink takedown monitor",
+  "version": "1.0.0",
+  "websiteUrl": "https://stayedlive.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/stayed-live-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stayedlive.com/mcp"
+    }
+  ]
+}

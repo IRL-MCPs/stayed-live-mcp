@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stayed-live": {
+      "type": "http",
+      "url": "https://stayedlive.com/mcp"
+    }
+  }
+}

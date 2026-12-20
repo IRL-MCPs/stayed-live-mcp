@@ -1,0 +1,14 @@
+{
+  "name": "stayed-live",
+  "version": "1.0.0",
+  "description": "Automated 24/7 website change, competitor offer, inventory restock, and backlink takedown monitoring with SHA-256 snapshot history and structured diffs.",
+  "mcpServers": {
+    "stayed-live": {
+      "type": "http",
+      "url": "https://stayedlive.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
